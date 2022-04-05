@@ -1,8 +1,12 @@
 ## Application
 - [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)
+
 - [Usage](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Usage)
+
 - [Configs](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Configs)
+
 - [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)
+
 
 ## VRChat 
 - Avatar Integration
@@ -19,7 +23,7 @@
 
     - Requirements
 
-      - EP Memory Usage
+      - Memory Usage
 
     - Importing the SDK
 
@@ -34,4 +38,3 @@
   - Importing the SDK
 
   - Setup
-  
