@@ -9,17 +9,17 @@
 
 
 ## VRChat 
-- ### Avatar Integration
+- ### Application Usage
 
-  - ### Usage
+  - ### Requirements
 
-    - ### Requirements
+  - ### Setup
 
-    - ### Setup
+  - ### Common Issues/Problems
 
-    - ### Common Issues/Problems
+<br/>
 
-  - ### Custom Avatar Creation
+- ### Custom Avatar Creation
 
     - ### Requirements
 
@@ -27,9 +27,11 @@
 
     - ### Importing the SDK
 
-    - ### Applying Devices
+    - ### Setup
 
     - ### Common Issues/Problems
+
+<br/>
 
 - ### Udon AudioLink Extension
 
