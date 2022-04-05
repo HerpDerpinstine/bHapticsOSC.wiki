@@ -7,7 +7,7 @@
 
 - ### [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)
 
-- ### [Common Issues/Problems](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-CommonIssues)
+- ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-CommonIssues)
 
 <br/>
 
@@ -20,7 +20,7 @@
 
   - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Configuration)
 
-  - ### [Common Issues/Problems](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-CommonIssues)
+  - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-CommonIssues)
 
 <br/>
 
@@ -34,7 +34,7 @@
 
     - ### Setup
 
-    - ### Common Issues/Problems
+    - ### Common Issues & Fixes
 
 <br/>
 
@@ -46,4 +46,4 @@
 
   - ### Setup
 
-  - ### Common Issues/Problems
+  - ### Common Issues & Fixes
