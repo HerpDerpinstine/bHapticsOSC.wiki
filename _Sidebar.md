@@ -4,26 +4,34 @@
 - [Configs](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Configs)
 - [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)
 
-## VRChat
+## VRChat 
 - Avatar Integration
-  
-- Usage
-  
+
+  - Usage
+
     - Requirements
-  
+
+    - Setup
+
+    - Common Issues/Problems
+
   - Custom Avatar Creation
-  
+
     - Requirements
-  
-      - Memory Usage
-  
+
+      - EP Memory Usage
+
     - Importing the SDK
-  
+
     - Applying Devices
-  
-- Udon AudioLink
-  
+
+    - Common Issues/Problems
+
+- Udon AudioLink Extension
+
   - Requirements
-  
+
+  - Importing the SDK
+
   - Setup
   
