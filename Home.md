@@ -1,2 +1,5 @@
 Welcome to the bHapticsOSC wiki!
 Here you can find all manner of Documentation.
+
+**_### THIS WIKI IS A WIP AND BASED ON THE BHAPTICSOSC [DEVELOPMENT]() BRANCH_**
+**_### DO NOT ATTEMPT TO USE THIS DOCUMENTATION WITH THE CURRENT RELEASE VERSION_**
