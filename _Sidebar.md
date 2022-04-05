@@ -1,5 +1,5 @@
 ## Application
-- [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)
+-  <font size="32">[Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)</font>
 
 - [Usage](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Usage)
 
