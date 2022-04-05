@@ -1,4 +1,4 @@
-## Application
-### [Usage](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Usage) 
+# Application
+### [Usage](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Usage)  
 ### [Configs](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Configs)  
-### [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)
+### [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)  
