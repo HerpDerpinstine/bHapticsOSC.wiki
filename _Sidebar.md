@@ -14,9 +14,9 @@
 
   - ### Requirements
 
-  - ### Configuration
-
   - ### Setup
+
+  - ### Configuration
 
   - ### Common Issues/Problems
 
