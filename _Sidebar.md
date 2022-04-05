@@ -7,6 +7,7 @@
 
 - ### [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)
 
+<br/>
 
 ## VRChat 
 - ### Application Usage
