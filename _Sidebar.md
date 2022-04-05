@@ -20,7 +20,7 @@
 
   - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Configuration)
 
-  - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-CommonIssues)
+  - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Common-Issues-&-Fixes)
 
 <br/>
 
