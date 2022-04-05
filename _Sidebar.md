@@ -3,22 +3,24 @@
 
 - ### [Usage](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Usage)
 
-- ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Configs)
+- ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Configuration)
 
 - ### [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)
+
+- ### [Common Issues/Problems](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-CommonIssues)
 
 <br/>
 
 ## VRChat 
 - ### Application Usage
 
-  - ### Requirements
+  - ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Requirements)
 
-  - ### Setup
+  - ### [Setup](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Setup)
 
-  - ### Configuration
+  - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Configuration)
 
-  - ### Common Issues/Problems
+  - ### [Common Issues/Problems](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-CommonIssues)
 
 <br/>
 
@@ -43,3 +45,5 @@
   - ### Importing the SDK
 
   - ### Setup
+
+  - ### Common Issues/Problems
