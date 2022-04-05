@@ -1,40 +1,40 @@
 ## Application
-- ###  [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)
+- ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)
 
-- [Usage](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Usage)
+- ### [Usage](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Usage)
 
-- [Configs](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Configs)
+- ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Configs)
 
-- [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)
+- ### [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)
 
 
 ## VRChat 
-- Avatar Integration
+- ### Avatar Integration
 
-  - Usage
+  - ### Usage
 
-    - Requirements
+    - ### Requirements
 
-    - Setup
+    - ### Setup
 
-    - Common Issues/Problems
+    - ### Common Issues/Problems
 
-  - Custom Avatar Creation
+  - ### Custom Avatar Creation
 
-    - Requirements
+    - ### Requirements
 
-      - Memory Usage
+      - ### Memory Usage
 
-    - Importing the SDK
+    - ### Importing the SDK
 
-    - Applying Devices
+    - ### Applying Devices
 
-    - Common Issues/Problems
+    - ### Common Issues/Problems
 
-- Udon AudioLink Extension
+- ### Udon AudioLink Extension
 
-  - Requirements
+  - ### Requirements
 
-  - Importing the SDK
+  - ### Importing the SDK
 
-  - Setup
+  - ### Setup
