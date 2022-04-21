@@ -14,20 +14,20 @@
 ## VRChat 
 - ### Application
 
-  - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-~-Configuration)
+    - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-~-Configuration)
 
-  - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-~-Common-Issues-&-Fixes)
+    - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-~-Common-Issues-&-Fixes)
 
 <br/>
 
 - ### Custom Avatar Integration
 
-    - ### Requirements
+    - ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Requirements)
 
-    - ### Importing AnimatorAsCode
+    - ### [Importing AnimatorAsCode](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Importing-AnimatorAsCode)
 
-    - ### Importing the SDK
+    - ### [Importing the SDK](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Importing-the-SDK)
 
-    - ### Applying Integration
+    - ### [Applying Integration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Applying-Integration)
 
-    - ### Common Issues & Fixes
+    - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Common-Issues-&-Fixes)
