@@ -10,6 +10,7 @@
 - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Common-Issues-&-Fixes)
 
 <br/>
+<br/>
 
 ## VRChat 
 - ### Application
