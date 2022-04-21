@@ -12,11 +12,7 @@
 <br/>
 
 ## VRChat 
-- ### Application Usage
-
-  - ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Requirements)
-
-  - ### [Setup](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Setup)
+- ### Application
 
   - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Configuration)
 
