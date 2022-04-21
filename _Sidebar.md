@@ -24,7 +24,7 @@
 
 <br/>
 
-- ### Custom Avatar Creation
+- ### Custom Avatar Integration
 
     - ### Requirements
 
