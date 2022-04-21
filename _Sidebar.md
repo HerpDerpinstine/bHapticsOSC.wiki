@@ -25,7 +25,7 @@
 
     - ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Requirements)
 
-    - ### [Importing AnimatorAsCode](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Importing-AnimatorAsCode)
+    - ### [Importing Animator As Code](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Importing-Animator-As-Code)
 
     - ### [Importing the SDK](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Importing-the-SDK)
 
