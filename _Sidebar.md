@@ -14,9 +14,9 @@
 ## VRChat 
 - ### Application
 
-  - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-ApplicationUsage-Configuration)
+  - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-~-Configuration)
 
-  - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-Usage-~-Common-Issues-&-Fixes)
+  - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-~-Common-Issues-&-Fixes)
 
 <br/>
 
