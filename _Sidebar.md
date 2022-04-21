@@ -32,6 +32,6 @@
 
     - ### Importing the SDK
 
-    - ### Setup
+    - ### Applying Integration
 
     - ### Common Issues & Fixes
