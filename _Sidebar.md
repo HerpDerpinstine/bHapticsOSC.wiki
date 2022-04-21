@@ -35,15 +35,3 @@
     - ### Setup
 
     - ### Common Issues & Fixes
-
-<br/>
-
-- ### Udon AudioLink Extension
-
-  - ### Requirements
-
-  - ### Importing the SDK
-
-  - ### Setup
-
-  - ### Common Issues & Fixes
