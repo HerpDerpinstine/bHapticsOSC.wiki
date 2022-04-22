@@ -1,11 +1,6 @@
-- Download the VRChat support SDK from [Releases](https://github.com/HerpDerpinstine/bHapticsOSC/releases).  
+- Download the VRCSDK UnityPackage from [Releases](https://github.com/HerpDerpinstine/bHapticsOSC/releases).  
+Import the UnityPackage to your Project.  
 
-<INSERT_IMAGE_HERE>  
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_cai_sdk_1.png)
 
-<INSERT_IMAGE_HERE>  
-
-- Import the VRChat support SDK to your Project.  
-
-<INSERT_IMAGE_HERE>  
-
-<INSERT_IMAGE_HERE>  
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_cai_sdk_2.png)
