@@ -10,5 +10,6 @@ The display is clickable allowing you to select which Device you want to edit.
 ![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_cai_av_3.png) 
 
 - After you are done customizing the integration to your liking click the ``APPLY INTEGRATION`` button.  
+A message window will appear once the process has completed.  
 
 ![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_cai_av_4.png) 
