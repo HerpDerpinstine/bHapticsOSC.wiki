@@ -1,10 +1,3 @@
-## General
-- ### [Useful Links](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Useful-Links)
-
-- ### [Media](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Media)
-
-<br/>
-
 ## Application
 - ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)
 
