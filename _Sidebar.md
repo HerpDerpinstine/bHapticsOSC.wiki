@@ -8,8 +8,6 @@
 ## Application
 - ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)
 
-- ### [Usage](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Usage)
-
 - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Configuration)
 
 - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Common-Issues-&-Fixes)
