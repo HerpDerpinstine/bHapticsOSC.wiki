@@ -17,7 +17,7 @@
 <br/>
 
 ## VRChat 
-- ### Application
+- ### Application:
 
     - ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-~-Requirements)
 
@@ -27,9 +27,7 @@
 
     - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-~-Common-Issues-&-Fixes)
 
-<br/>
-
-- ### Custom Avatar Integration
+- ### Custom Avatar Integration:
 
     - ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Requirements)
 
