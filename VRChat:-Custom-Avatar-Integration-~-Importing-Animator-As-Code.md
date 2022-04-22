@@ -6,4 +6,4 @@ or by going to the [official repository](https://github.com/hai-vr/av3-animator-
 
 - Extract the ``av3-animator-as-code-main`` Folder from the ZIP to the Root of your Project's Assets folder.  
 
-<INSERT_IMAGE_HERE>
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_cai_aac_2.png)
