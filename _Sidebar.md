@@ -5,8 +5,6 @@
 
 - ### [Configuration](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Configuration)
 
-- ### [OscSender](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-OscSender)
-
 - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Common-Issues-&-Fixes)
 
 <br/>
