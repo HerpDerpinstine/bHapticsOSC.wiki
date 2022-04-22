@@ -4,7 +4,6 @@
 - ### [Media](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Media)
 
 <br/>
-<br/>
 
 ## Application
 - ### [Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)
@@ -16,7 +15,6 @@
 - ### [Common Issues & Fixes](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Common-Issues-&-Fixes)
 
 <br/>
-<br/>  
 
 ## VRChat 
 - ### Application
