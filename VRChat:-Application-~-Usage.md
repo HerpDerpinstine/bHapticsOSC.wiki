@@ -1,9 +1,7 @@
 ### Prerequisite:
 
 - Make sure that you have already followed the documentation listed below:  
-[Application: Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)  
-[Application: Usage](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Usage)  
-[VRChat: Application ~ Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Application-~-Requirements)  
+[Application: Requirements](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/Application:-Requirements)
 
 ---
 
