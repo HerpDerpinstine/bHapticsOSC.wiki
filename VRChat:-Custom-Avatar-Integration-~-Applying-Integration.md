@@ -1,3 +1,13 @@
+### Prerequisite:
+
+- Make sure that you have followed the documentation listed below before continuing:  
+[Importing Animator As Code](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Importing-Animator-As-Code)  
+[Importing the SDK](https://github.com/HerpDerpinstine/bHapticsOSC/wiki/VRChat:-Custom-Avatar-Integration-~-Importing-the-SDK)  
+
+---
+
+### Integration:
+
 - Add the ``bHapticsOSC Integration`` component next to the Avatar Descriptor.  
 
 ![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_cai_av_1.png) 
