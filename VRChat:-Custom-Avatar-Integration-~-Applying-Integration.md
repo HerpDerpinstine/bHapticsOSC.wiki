@@ -2,8 +2,6 @@
 
 <INSERT_IMAGE_HERE>  
 
-<INSERT_IMAGE_HERE>  
-
 - In the component add the Devices and settings of your choosing.  
 The display is clickable allowing you to select which Device you want to edit.  
 
