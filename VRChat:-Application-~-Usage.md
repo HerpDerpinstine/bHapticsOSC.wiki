@@ -32,3 +32,9 @@ You can either make your own or find several example ones in the [bHaptics Avata
 <INSERT_IMAGE_HERE>  
 
 <INSERT_IMAGE_HERE>  
+
+- Open the AV3 Radial Menu and make sure OSC is toggled on.
+
+<INSERT_IMAGE_HERE>  
+
+<INSERT_IMAGE_HERE>  
