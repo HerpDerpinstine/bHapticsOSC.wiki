@@ -26,8 +26,8 @@ Wait for the game to load you into your homeworld.
 
 <INSERT_IMAGE_HERE>
 
-- Change into a bHaptics Compatible Avatar.
-You can either make your own or find several example ones in the bHaptics Avatar World.
+- Change into a bHaptics Compatible Avatar.  
+You can either make your own or find several example ones in the [bHaptics Avatar World](https://vrchat.com/home/world/wrld_84e1a940-c139-44dc-8ddf-e2a3c5b2a4d9).
 
 <INSERT_IMAGE_HERE>  
 
