@@ -1,6 +1,6 @@
 - Add the ``bHapticsOSC Integration`` component next to the Avatar Descriptor.  
 
-<INSERT_IMAGE_HERE>  
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_cai_av_1.png) 
 
 - In the component add the Devices and settings of your choosing.  
 The display is clickable allowing you to select which Device you want to edit.  
