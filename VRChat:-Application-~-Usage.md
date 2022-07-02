@@ -10,24 +10,24 @@
 - Launch VRChat through your preferred platform.  
 Wait for the game to load you into your homeworld.  
 
-![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_app_usage_1.png) 
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_1.png) 
   
-![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_app_usage_2.png) 
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_2.png) 
   
 - Open the bHaptics Player and connect your Devices.
 
-![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_app_usage_3.png) 
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_3.png) 
 
 - Run bHapticsOSC.
 
-![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_app_usage_4.png) 
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_4.png) 
 
 - Change into a bHaptics Compatible Avatar.  
 You can either make your own or find several example ones in the [bHaptics Avatar World](https://vrchat.com/home/world/wrld_84e1a940-c139-44dc-8ddf-e2a3c5b2a4d9).
 
-![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_app_usage_5.png) 
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_5.png) 
 
-![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/development/Images/vrc_app_usage_6.png) 
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_6.png) 
 
 - Open the AV3 Radial Menu and make sure OSC is Enabled.
 
