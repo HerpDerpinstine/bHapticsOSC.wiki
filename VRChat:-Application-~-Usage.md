@@ -20,13 +20,11 @@ Wait for the game to load you into your homeworld.
 
 - Download and extract the [Latest](https://github.com/HerpDerpinstine/bHapticsOSC/releases/latest) application zip from [Releases](https://github.com/HerpDerpinstine/bHapticsOSC)
 
-![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_4_1.png) 
-
 - Run ``bHapticsOSC.exe``
 
-![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_4_2.png) 
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_4_1.png) 
 
-![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_4_3.png) 
+![](https://github.com/HerpDerpinstine/bHapticsOSC/raw/master/Documentation/vrc_app_usage_4_2.png) 
 
 - Change into a bHaptics Compatible Avatar.  
 You can either make your own or find several example ones in the [bHaptics Avatar World](https://vrchat.com/home/world/wrld_84e1a940-c139-44dc-8ddf-e2a3c5b2a4d9).
